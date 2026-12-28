@@ -1,0 +1,11 @@
+* text=auto
+*.SLDPRT binary
+*.SLDASM binary
+*.pptx binary
+*.pdf binary
+*.png binary
+*.bat text eol=crlf
+*.3mf binary
+*.mp4 binary
+*.gif binary
+*.jpg binary

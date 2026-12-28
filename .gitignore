@@ -1,0 +1,19 @@
+# Real photos, names and messages, kept on this computer only
+private/
+
+# SolidWorks and Office temporary files
+~$*
+*.tmp
+*.bak
+
+# Printer files, made again from cad/print
+*.gcode
+
+# Arduino and test builds
+build/
+*.exe
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
