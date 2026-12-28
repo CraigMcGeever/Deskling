@@ -5151,6 +5151,10 @@ function drawTiles() {
     renderScreen(tbuf, s);
     paintTile(tiles.time[i], tbuf);
   });
+  tiles.photos.forEach((tile, i) => {
+    drawPhoto(tbuf, i);
+    paintTile(tile, tbuf);
+  });
   tbuf.fill(0);
   EVENT_POOL.forEach((label, i) => {
     tbuf.fill(0);

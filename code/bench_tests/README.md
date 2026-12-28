@@ -38,3 +38,11 @@ See [the wiring diagram](../../docs/wiring_diagram.png) for the full circuit.
 - **GPIO21** is the UART TX pin, which the bootloader drives briefly at power-up. A 1 kΩ resistor in series with it protects it if you want to be careful.
 - **Speaker:** never connect either speaker wire to GND. The amp's outputs are bridged.
 - Shared files (`clock_time`, `rtc_ds3231`, `synth`, `audio`, `assets`, `face_engine`, `expressions`, `sprites`, and in Test 8 also `device`, `games`, `anims`, `text`, `bitmaps`) are copies of the ones in `code/FullVersion`, because each Arduino sketch has to be self-contained. If you change one there, copy it across.
+
+## On the bench
+
+The full firmware running on loose parts, before they went into the case. Click a clip for the [whole video](../../docs/bench_test_1.mp4), which shows the original version with real photos.
+
+| Faces | Stack |
+| --- | --- |
+| [![Tapping through the faces](../../docs/images/faces_on_hardware.gif)](../../docs/bench_test_1.mp4) | [![Playing Stack](../../docs/images/stack_game.gif)](../../docs/bench_test_1.mp4) |

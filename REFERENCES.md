@@ -62,4 +62,4 @@ These were downloaded to check that everything fitted. They belong to their auth
 
 ## Tools
 
-SolidWorks, ElegooSlicer, Arduino IDE, Node.js and g++. [Claude](https://claude.ai) by Anthropic, an AI model, helped write the simulator, firmware, tests and this documentation, and drew the wiring diagram.
+SolidWorks, ElegooSlicer, Arduino IDE, Node.js, g++, [Blender](https://www.blender.org) (CAD renders) and [FFmpeg](https://ffmpeg.org) (video clips). [Claude](https://claude.ai) by Anthropic, an AI model, helped write the simulator, firmware, tests and this documentation, drew the wiring diagram and control guide, and made the renders and screen recordings.

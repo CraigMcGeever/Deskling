@@ -8,24 +8,47 @@ Designed and built by Craig McGeever as a birthday gift, November to December 20
 
 Names and photos on the real stand are private. In this copy they are replaced by screens that say `INPUT NAME` and `INPUT PHOTO 1` to `7`. See [Make it your own](#make-it-your-own).
 
-## What it does
+## What the screen does
 
-| Faces | Games |
+These clips are recorded straight from the simulator, pixel for pixel. The firmware draws the same frames.
+
+| Idle | Tapping through the faces |
 | --- | --- |
-| [![Changing faces on the real screen](docs/images/faces_on_hardware.gif)](docs/bench_test_1.mp4) | [![Playing Stack on the real screen](docs/images/stack_game.gif)](docs/bench_test_1.mp4) |
-| Tap the touchpad for the next face. Hold it to hear that face's chirp. | One of three minigames, played at 1.5 times speed here. |
+| ![The face blinking and glancing around](docs/images/screen/idle.gif) | ![Animated preview of twelve of the faces](docs/images/faces.gif) |
+| Left alone, it blinks and looks around at random. | 19 faces, one tap each. |
 
-Click either clip for the full [first bench test](docs/bench_test_1.mp4). There is also a [second one](docs/bench_test_2.mp4), which ends with the simulator running on a laptop. Both show the original version, so real photos and names may appear on screen.
+| Birthday sequence | Random messages |
+| --- | --- |
+| ![Happy birthday banner, cake, present and a wave](docs/images/screen/birthday.gif) | ![Short messages typed onto the screen](docs/images/screen/messages.gif) |
+| Hidden behind a [secret code](#secret-codes). Tap to blow out the candle and open the present. | Cute, complimentary or motivational. One can turn up at 18:00. |
 
-- **Faces:** 19 expressions that blink and glance around.
-- **Time:** clock, alarm with snooze, and a photo folder.
-- **Games:** Flight, Stack and Robo Run, with saved best scores.
-- **Daily events:** good morning at 07:00, a surprise animation or message at 18:00, goodnight at 23:00. The face sleeps overnight.
-- **Hidden birthday sequence:** hold the touchpad, move switch 1 back and forth twice, then let go.
+| Time | Photos |
+| --- | --- |
+| ![The clock, alarm and photo folder screens](docs/images/screen/clock_alarm_photos.gif) | ![Opening the photo folder and tapping through seven photos](docs/images/screen/photos.gif) |
+| Clock, alarm and photo folder. | Hold to open the folder, tap for the next one. |
 
-![Animated preview of twelve of the faces](docs/images/faces.gif)
+| 18:00 surprises | 07:00 and 23:00 |
+| --- | --- |
+| ![Banner flyby, hearts, flowers, sparkles, wave, workout and study animations](docs/images/screen/surprises.gif) | ![Good morning, then goodnight and a sleeping face](docs/images/screen/morning_and_night.gif) |
+| One a day, picked at random. | Good morning, then goodnight. It sleeps in between. |
 
-The three switches each have three positions:
+| Flight | Stack | Robo Run |
+| --- | --- | --- |
+| ![Flight minigame](docs/images/screen/flight.gif) | ![Stack minigame](docs/images/screen/stack.gif) | ![Robo Run minigame](docs/images/screen/robo_run.gif) |
+| Tap to flap through the gaps. | Tap to drop each block. | Tap to jump. |
+
+## How to control it
+
+![The front panel with every control labelled](docs/images/controls.png)
+
+There is one touchpad and three switches. **Tap** means next. **Hold** for 0.8 seconds means select.
+
+![Each control being used, with captions](docs/images/controls_demo.gif)
+
+| | Faces | Time | Games |
+| --- | --- | --- | --- |
+| **Tap** | Next face | Next screen | Next game, or play |
+| **Hold** | Hear that face's chirp | Set the clock or alarm, open or close the photos | Start or pause |
 
 | Switch | Up | Middle | Down |
 | --- | --- | --- | --- |
@@ -33,11 +56,76 @@ The three switches each have three positions:
 | 2 Sound | Sound and alarm | Sound only | Mute |
 | 3 Mode | Faces | Time | Games |
 
-The [firmware notes](code/FullVersion/README.md) cover every control in detail.
+When the alarm rings, tap to snooze for five minutes or hold to stop it.
+
+### Secret codes
+
+Hold the touchpad, move one switch back and forth twice (four moves within six seconds), then let go.
+
+| Switch 1: birthday | Switch 2: message. Switch 3: surprise |
+| --- | --- |
+| ![Entering the birthday code](docs/images/secret_code_birthday.gif) | ![Entering the message and surprise codes](docs/images/secret_code_messages.gif) |
+
+The [control guide](docs/CONTROLS.md) also shows how to set the clock and the alarm.
+
+## The finished stand in use
+
+Filmed on 5 December 2026. Click any clip for the [full captioned video, 3 min 26 s, with sound](docs/using_it.mp4).
+
+| Faces | Switches |
+| --- | --- |
+| [![Tapping through the faces](docs/images/hardware/faces.gif)](docs/using_it.mp4) | [![Moving switches 1 and 2, each with its own animation](docs/images/hardware/switches.gif)](docs/using_it.mp4) |
+
+| Clock, alarm and photo folder | Choosing a game |
+| --- | --- |
+| [![Switching to Time and tapping through the screens](docs/images/hardware/time.gif)](docs/using_it.mp4) | [![The games menu, starting and pausing Flight](docs/images/hardware/menu.gif)](docs/using_it.mp4) |
+
+| Stack | Robo Run |
+| --- | --- |
+| [![Playing Stack](docs/images/hardware/stack.gif)](docs/using_it.mp4) | [![Playing Robo Run](docs/images/hardware/run.gif)](docs/using_it.mp4) |
+
+| Entering the birthday code | Drawers, turning tray and storage |
+| --- | --- |
+| [![Holding the pad, flicking switch 1, then the birthday sequence](docs/images/hardware/birthday.gif)](docs/using_it.mp4) | [![Opening the drawers, turning the tray and filling the stand](docs/images/hardware/storage.gif)](docs/using_it.mp4) |
+
+There is also one [unbroken take of every control](docs/full_test.mp4), and two earlier bench tests from 28 November, before the electronics went into the case ([first](docs/bench_test_1.mp4), [second](docs/bench_test_2.mp4)). Those three show the original version, with real photos on screen.
 
 ## Try it without the hardware
 
 Download [`code/simulator/OLED_Face_Simulator.html`](code/simulator/OLED_Face_Simulator.html) and open it in a browser. It behaves like the real stand, including the sounds and games. The firmware was ported from it.
+
+![Using the simulator: clicking faces, jumping the clock, opening photos and playing a game](docs/images/simulator.gif)
+
+Click the touchpad and switches, or use the keyboard:
+
+| Key | Does |
+| --- | --- |
+| `Space` or `T` | Touchpad: tap, or hold for 0.8 seconds |
+| `1` `2` `3` | Move switch 1, 2 or 3 up a step |
+| `Q` `W` `E` | Move switch 1, 2 or 3 down a step |
+| Left and right arrows | Step through the faces |
+
+Every screen, message, event and sound also has its own tile to click. Buttons beside the clock jump to just before 07:00, 18:00, 23:00 or the alarm, so there is no waiting.
+
+![Tiles for the time screens, photos and scheduled events](docs/images/simulator_tiles.png)
+
+This is the secret code being tested on a laptop during the bench tests:
+
+![Birthday sequence running in the simulator on a laptop](docs/images/simulator_birthday.gif)
+
+## CAD
+
+![Render of the whole stand](docs/images/cad_render.jpg)
+
+![The stand coming apart and going back together](docs/images/cad_explode.gif)
+
+![Exploded view of the whole stand, labelled](docs/images/cad_exploded.jpg)
+
+The robot module is self-contained. The electronics sit on a tray that slides in from the back.
+
+![Exploded view of the robot module, labelled](docs/images/cad_module_exploded.jpg)
+
+![The robot module on its own, with its arms fitted](docs/images/cad_module.jpg)
 
 ## What is in this repository
 
@@ -47,7 +135,7 @@ code/
   FullVersion/        The stand's firmware, an Arduino sketch
   bench_tests/        Eight small sketches for testing one part at a time
   simulator/          The stand in a web page
-docs/                 Wiring diagram, videos and images
+docs/                 Control guide, wiring diagram, videos and images
 licenses/             Licences for code by other people
 REFERENCES.md         Everyone and everything this project builds on
 ```
@@ -140,6 +228,6 @@ The first version had five two-position switches and a turning tray on each side
 
 ## Credits
 
-The eyes are based on **Otto** by [txp666](https://github.com/txp666/otto-emoji-gif-component), found through [joelbaby's OLED version](https://github.com/joelbaby/esp32-oled-animated-faces). The way the face moves follows a sketch by [Tech Talkies](https://www.youtube.com/@techtalkies1). The birthday, flower, workout and photo folder animations came from [OLED Animation Maker](https://www.oledanimationmaker.com/), whose icon library includes icons by [Icons8](https://icons8.com). The simulator and firmware were written with help from Claude, an AI model by Anthropic.
+The eyes are based on **Otto** by [txp666](https://github.com/txp666/otto-emoji-gif-component), found through [joelbaby's OLED version](https://github.com/joelbaby/esp32-oled-animated-faces). The way the face moves follows a sketch by [Tech Talkies](https://www.youtube.com/@techtalkies1). The birthday, flower, workout and photo folder animations came from [OLED Animation Maker](https://www.oledanimationmaker.com/), whose icon library includes icons by [Icons8](https://icons8.com). The renders were made in [Blender](https://www.blender.org). The simulator, firmware and renders were made with help from Claude, an AI model by Anthropic.
 
 [`REFERENCES.md`](REFERENCES.md) has the full list, with licences.
