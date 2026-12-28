@@ -4,9 +4,39 @@ A desk organiser and makeup stand with a small robot built into the middle. It h
 
 Designed and built by Craig McGeever as a birthday gift, November to December 2026.
 
-![The finished stand: two-tier turning tray, brush pot, robot module and drawers](docs/images/stand.jpg)
+[![Mock-up render of the stand in use, with a phone, makeup, stationery and ornaments](docs/images/deskling_in_use.gif)](docs/images/deskling_in_use.jpg)
+
+*Mock-up: a render of the CAD with example objects, not a photo. The face is a recording from the simulator.*
+
+![The stand coming apart and going back together](docs/images/cad_explode.gif)
+
+Jump to the [videos of the finished stand](#the-finished-stand-in-use), the [control guide](#how-to-control-it), the [simulator](#try-it-without-the-hardware) or the [build](#building-it).
 
 Names and photos on the real stand are private. In this copy they are replaced by screens that say `INPUT NAME` and `INPUT PHOTO 1` to `7`. See [Make it your own](#make-it-your-own).
+
+## The finished stand in use
+
+![The real finished stand, with Happy Birthday on its screen](docs/images/stand.jpg)
+
+Filmed on 5 December 2026. Click any clip for the [full captioned video, 3 min 26 s, with sound](docs/using_it.mp4).
+
+| Faces | Switches |
+| --- | --- |
+| [![Tapping through the faces](docs/images/hardware/faces.gif)](docs/using_it.mp4) | [![Moving switches 1 and 2, each with its own animation](docs/images/hardware/switches.gif)](docs/using_it.mp4) |
+
+| Clock, alarm and photo folder | Choosing a game |
+| --- | --- |
+| [![Switching to Time and tapping through the screens](docs/images/hardware/time.gif)](docs/using_it.mp4) | [![The games menu, starting and pausing Flight](docs/images/hardware/menu.gif)](docs/using_it.mp4) |
+
+| Stack | Robo Run |
+| --- | --- |
+| [![Playing Stack](docs/images/hardware/stack.gif)](docs/using_it.mp4) | [![Playing Robo Run](docs/images/hardware/run.gif)](docs/using_it.mp4) |
+
+| Entering the birthday code | Drawers, turning tray and storage |
+| --- | --- |
+| [![Holding the pad, flicking switch 1, then the birthday sequence](docs/images/hardware/birthday.gif)](docs/using_it.mp4) | [![Opening the drawers, turning the tray and filling the stand](docs/images/hardware/storage.gif)](docs/using_it.mp4) |
+
+There is also one [unbroken take of every control](docs/full_test.mp4), and two earlier bench tests from 28 November, before the electronics went into the case ([first](docs/bench_test_1.mp4), [second](docs/bench_test_2.mp4)). Those three show the original version, with real photos on screen.
 
 ## What the screen does
 
@@ -68,28 +98,6 @@ Hold the touchpad, move one switch back and forth twice (four moves within six s
 
 The [control guide](docs/CONTROLS.md) also shows how to set the clock and the alarm.
 
-## The finished stand in use
-
-Filmed on 5 December 2026. Click any clip for the [full captioned video, 3 min 26 s, with sound](docs/using_it.mp4).
-
-| Faces | Switches |
-| --- | --- |
-| [![Tapping through the faces](docs/images/hardware/faces.gif)](docs/using_it.mp4) | [![Moving switches 1 and 2, each with its own animation](docs/images/hardware/switches.gif)](docs/using_it.mp4) |
-
-| Clock, alarm and photo folder | Choosing a game |
-| --- | --- |
-| [![Switching to Time and tapping through the screens](docs/images/hardware/time.gif)](docs/using_it.mp4) | [![The games menu, starting and pausing Flight](docs/images/hardware/menu.gif)](docs/using_it.mp4) |
-
-| Stack | Robo Run |
-| --- | --- |
-| [![Playing Stack](docs/images/hardware/stack.gif)](docs/using_it.mp4) | [![Playing Robo Run](docs/images/hardware/run.gif)](docs/using_it.mp4) |
-
-| Entering the birthday code | Drawers, turning tray and storage |
-| --- | --- |
-| [![Holding the pad, flicking switch 1, then the birthday sequence](docs/images/hardware/birthday.gif)](docs/using_it.mp4) | [![Opening the drawers, turning the tray and filling the stand](docs/images/hardware/storage.gif)](docs/using_it.mp4) |
-
-There is also one [unbroken take of every control](docs/full_test.mp4), and two earlier bench tests from 28 November, before the electronics went into the case ([first](docs/bench_test_1.mp4), [second](docs/bench_test_2.mp4)). Those three show the original version, with real photos on screen.
-
 ## Try it without the hardware
 
 Download [`code/simulator/OLED_Face_Simulator.html`](code/simulator/OLED_Face_Simulator.html) and open it in a browser. It behaves like the real stand, including the sounds and games. The firmware was ported from it.
@@ -115,9 +123,11 @@ This is the secret code being tested on a laptop during the bench tests:
 
 ## CAD
 
-![Render of the whole stand](docs/images/cad_render.jpg)
+![Mock-up render of a phone resting on the stand above the robot](docs/images/phone_stand.jpg)
 
-![The stand coming apart and going back together](docs/images/cad_explode.gif)
+*Mock-up render with example objects.*
+
+The slot behind the front panel holds a phone upright, leaning on the two pots.
 
 ![Exploded view of the whole stand, labelled](docs/images/cad_exploded.jpg)
 
@@ -125,7 +135,9 @@ The robot module is self-contained. The electronics sit on a tray that slides in
 
 ![Exploded view of the robot module, labelled](docs/images/cad_module_exploded.jpg)
 
-![The robot module on its own, with its arms fitted](docs/images/cad_module.jpg)
+| The whole stand | The module on its own, with its arms |
+| --- | --- |
+| ![Render of the whole empty stand](docs/images/cad_render.jpg) | ![The robot module on its own, with its arms fitted](docs/images/cad_module.jpg) |
 
 ## What is in this repository
 

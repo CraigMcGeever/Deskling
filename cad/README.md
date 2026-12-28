@@ -4,6 +4,8 @@
 
 The renders use the real part shapes and positions from the SolidWorks assembly. The bearing, amplifier and touch board are simplified stand-ins, and the side arms are only shown on the module views.
 
+The pictures of the stand in use are mock-ups. The phone, makeup, stationery, jewellery and ornaments were modelled for the render and are not part of this project.
+
 The parts were made in SolidWorks 2025. The full assembly is not included because it contains models made by other people ([listed here](../REFERENCES.md#cad-models-of-bought-parts)). SolidWorks may say it can't find `Assem3` when you open a part. The part still opens.
 
 ## Files
